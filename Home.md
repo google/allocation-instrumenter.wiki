@@ -1,4 +1,4 @@
-# Introduction
+# Getting Started
 
 The goal of the allocation instrumenter is to track allocations as they occur in a Java program.   First, you can build the sources by checking them out and running `ant dist`.  This will create a file called allocation.jar in the dist/ subdirectory.  Alternatively, you can [download allocation.jar here][jar].
 
