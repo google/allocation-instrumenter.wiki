@@ -133,4 +133,4 @@ This approach also adds hooks to instrument all of your allocations.  This may s
 
 `manualOnly` implies that we will only use the constructor instrumenter (i.e., we will instrument each class manually).
 
-[jar]: http://java-allocation-instrumenter.googlecode.com/files/allocation.jar
+[jar]: https://github.com/google/allocation-instrumenter/releases/download/java-allocation-instrumenter-3.0/java-allocation-instrumenter-3.0.jar
