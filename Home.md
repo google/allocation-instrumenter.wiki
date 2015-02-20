@@ -1,6 +1,20 @@
 # Getting Started
 
-The goal of the allocation instrumenter is to track allocations as they occur in a Java program.   First, you can build the sources by checking them out and running `mvn package`.  This will create a file called `java-allocation-instrumenter-${version}.jar` in the `target/` subdirectory.  Alternatively, you can [download allocation.jar here][jar].
+The goal of the allocation instrumenter is to track allocations as they occur in a Java program.
+
+### Getting the jar
+
+The latest release is available from [Maven Central][] as:
+
+```xml
+<dependency>
+  <groupId>com.google.code.java-allocation-instrumenter</groupId>
+  <artifactId>java-allocation-instrumenter</artifactId>
+  <version>3.0</version>
+</dependency>
+```
+
+You can also build the source yourself by checking it out and running `mvn package`. This will create a file called `java-allocation-instrumenter-${version}.jar` in the `target/` subdirectory. Alternatively, you can [download java-allocation-instrumenter-3.0.jar here][jar].
 
 ### Instrumenting Allocations
 
@@ -133,4 +147,5 @@ This approach also adds hooks to instrument all of your allocations.  This may s
 
 `manualOnly` implies that we will only use the constructor instrumenter (i.e., we will instrument each class manually).
 
+[Maven Central]: http://search.maven.org/#artifactdetails%7Ccom.google.code.java-allocation-instrumenter%7Cjava-allocation-instrumenter%7C3.0%7Cjar
 [jar]: https://github.com/google/allocation-instrumenter/releases/download/java-allocation-instrumenter-3.0/java-allocation-instrumenter-3.0.jar
