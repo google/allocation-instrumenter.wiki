@@ -4,7 +4,7 @@ The goal of the allocation instrumenter is to track allocations as they occur in
 
 ### Getting the jar
 
-The latest release is available from [Maven Central][] as:
+The [latest release][] is available from [Maven Central][] as:
 
 ```xml
 <dependency>
@@ -14,7 +14,7 @@ The latest release is available from [Maven Central][] as:
 </dependency>
 ```
 
-You can also build the source yourself by checking it out and running `mvn package`. This will create a file called `java-allocation-instrumenter-${version}.jar` in the `target/` subdirectory. Alternatively, you can [download java-allocation-instrumenter-3.0.jar here][jar].
+You can also build the source yourself by checking it out and running `mvn package`. This will create a file called `java-allocation-instrumenter-${version}.jar` in the `target/` subdirectory. Alternatively, you can download the jar [here][jar].
 
 ### Instrumenting Allocations
 
@@ -147,5 +147,6 @@ This approach also adds hooks to instrument all of your allocations.  This may s
 
 `manualOnly` implies that we will only use the constructor instrumenter (i.e., we will instrument each class manually).
 
+[latest release]: https://github.com/google/allocation-instrumenter/releases/tag/java-allocation-instrumenter-3.0
 [Maven Central]: http://search.maven.org/#artifactdetails%7Ccom.google.code.java-allocation-instrumenter%7Cjava-allocation-instrumenter%7C3.0%7Cjar
 [jar]: https://github.com/google/allocation-instrumenter/releases/download/java-allocation-instrumenter-3.0/java-allocation-instrumenter-3.0.jar
