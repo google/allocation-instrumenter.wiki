@@ -5,7 +5,7 @@ This outlines the basic process for doing a release.
 - [Maven](https://maven.apache.org/) installed on your machine
 - Key pair generated with gpg, with the public key registered with [several](http://pgp.mit.edu:11371/) [key](http://pool.sks-keyservers.net:11371/) [servers](http://keyserver.ubuntu.com:11371/)
   - Can generate with `gpg --gen-key` and export with `gpg --armor --export <your-email>`
-- Access to deploy under to the `com.google.code.java-allocation-instrumenter` group on Maven Central
+- Access to deploy to the `com.google.code.java-allocation-instrumenter` group on Maven Central
   - Requires an account on [oss.sonatype.org](https://oss.sonatype.org/)
 - Maven needs to be able to authenticate with [oss.sonatype.org](https://oss.sonatype.org/)
   - Find your Access Token by logging into [oss.sonatype.org](https://oss.sonatype.org/), finding your profile and clicking "Access Token" in the dropdown menu
