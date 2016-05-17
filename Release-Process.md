@@ -16,14 +16,14 @@ This outlines the basic process for doing a release.
 ### 1. Ensure build/tests succeed
 
 ```
+git checkout master
+git pull
 mvn clean install
 ```
 
 ### 2. Create a temporary release branch
 
 ```
-git checkout master
-git pull
 git checkout -b release<version>
 ```
 
