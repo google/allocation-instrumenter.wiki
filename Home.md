@@ -147,6 +147,10 @@ This approach also adds hooks to instrument all of your allocations.  This may s
 
 `manualOnly` implies that we will only use the constructor instrumenter (i.e., we will instrument each class manually).
 
+**Note that the constructor instrumenter will instrument every constructor in a given class.**  In classes with chained constructors, the instrumentation will be run multiple times: once for each constructor invoked.  To guard against this, you may wish to examine the stack using `Thread.getStackTrace` or Java 9's `StackWalker` API; if you are multiple levels deep in the `<init>` methods of a given class, you may be in a constructor chain.
+
+Of specific concern is that, in JDK 11, the Thread constructors now use chaining.  Those attempting to instrument Thread construction need to guard against the fact that their constructor initializers may be executed multiple times.
+
 [latest release]: https://github.com/google/allocation-instrumenter/releases/tag/java-allocation-instrumenter-3.0
 [Maven Central]: http://search.maven.org/#artifactdetails%7Ccom.google.code.java-allocation-instrumenter%7Cjava-allocation-instrumenter%7C3.0%7Cjar
 [jar]: https://github.com/google/allocation-instrumenter/releases/download/java-allocation-instrumenter-3.0/java-allocation-instrumenter-3.0.jar
